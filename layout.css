@@ -1,0 +1,147 @@
+html {
+    min-width: 320px;
+    overflow-x: auto;
+}
+*{
+    font-family: 'Poppins';
+    color: #101010;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    margin: 5px 10px;
+}
+body{
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    min-width: 320px;
+}
+.container{
+    min-width: 320px;
+    margin: 0 auto;
+    height: 100%;
+}
+.image-logo{
+    font-size: 20px;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+.nav-links span{
+    font-size: 15px;
+    text-align: center;
+    margin: 30px;
+}
+.nav-links a{
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+.nav-links a:hover{
+    background-color: white;
+    color: #101010;
+
+}
+.nav-register{
+    border: 1px #101010 solid;
+    background-color: transparent;
+    padding: 5px 20px;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 50px;
+}
+.content h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    width: 70%;
+    font-size: 100px;
+}
+.content hr{
+    width: 250px;
+}
+.content .text {
+    max-width: 30rem;
+    width: 100%;
+    text-align: justify;
+}
+.text p{
+    font-size: small;
+}
+.learn button{
+    border: none;
+    color: white;
+    font-weight: bold;
+    background-color: #101010;
+    padding: 5px 20px;
+    border-radius: 24px;
+    transition: all 0.3s ease;
+}
+.learn button:hover{
+    transform: scale(1.2);
+}
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+@media screen and (max-width: 768px) {
+    .hamburger {
+        display: block;
+        color: white;
+    }
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        backdrop-filter: blur(10px) brightness(0.8) contrast(1.2);
+        -webkit-backdrop-filter: blur(10px);
+        padding: 10px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+    .content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .header{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .header .judul{
+        text-align: center;
+    }
+    .header h1 {
+        font-size: 50px;
+        width: 100%;
+        text-align: center;
+    }
+    .content .text {
+        width: 90%;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .learn button {
+        padding: 10px 20px;
+    }
+     .nav-links.show {
+        display: flex;
+    } 
+    .footer{
+        text-align: center;
+    }
+}
